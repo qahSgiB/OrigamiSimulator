@@ -145,7 +145,7 @@ function initInteractivity(globals, globalsDrawing) {
 
   var clearColor = undefined;
 
-  var mouseButtonToDraw = 2;
+  var mouseButtonToDraw = 0;
   var lastMouse = undefined;
 
   return {

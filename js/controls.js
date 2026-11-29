@@ -1050,6 +1050,9 @@ function initControls(globals) {
         $("#drawing-redo .drawing-undo-text").toggleClass("drawing-undo-text-disabled", !canRedo);
     }
 
+    $("#controlsDrawing").on("mousemove", function (e) { e.stopPropagation(); });
+    $("#controlsDrawing").on("mousedown", function (e) { e.stopPropagation(); });
+    $("#controlsDrawing").on("mouseup", function (e) { e.stopPropagation(); });
 
     function setButtonGroup(id, callback) {
         $(id+" a").click(function(e) {
