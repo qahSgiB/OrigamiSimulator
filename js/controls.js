@@ -912,7 +912,7 @@ function initControls(globals) {
     setBrushTextureLink(0, 'assets/hors.png');
 
     // TODO: default values
-    setSlider("#brush-size", 50, 1, 100, 1, function (brushSize) {
+    setSlider("#brush-size", 20, 1, 100, 1, function (brushSize) {
         globals.drawing.brush.setMaskingRadius(brushSize);
 
         $('#brush-size-value').text(brushSize + ' px');
@@ -934,7 +934,7 @@ function initControls(globals) {
         $('#brush-angle-value').text((180 - angle) + '°');
     });
 
-    setCheckbox("#brush-depth-test", false, function (depthTest) {
+    setCheckbox("#brush-depth-test", true, function (depthTest) {
         globals.drawing.brush.setMaskingDepthTest(depthTest);
     });
 
@@ -995,8 +995,8 @@ function initControls(globals) {
 
         $('#brush-texture-image').attr('src', 'assets/hors.png');
 
-        $("#brush-size").slider('value', 50);
-        $('#brush-size-value').text('50 px');
+        $("#brush-size").slider('value', 20);
+        $('#brush-size-value').text('20 px');
 
         $("#brush-spacing").slider('value', 5);
         $('#brush-spacing-value').text('5 %');
@@ -1006,7 +1006,7 @@ function initControls(globals) {
         $("#brush-angle").slider('value', 90);
         $('#brush-angle-value').text('90°');
 
-        $("#brush-depth-test").prop('checked', false);
+        $("#brush-depth-test").prop('checked', true);
 
         var clearColor = $('#drawing-clear-color');
         clearColor.val('ffa6e6');

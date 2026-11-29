@@ -239,9 +239,9 @@ function initDrawing(globals) {
   var initBrushType = 3;
   var initBrushColor = '000000';
   var initBrushTexture = 'assets/hors.png';
-  var initBrushRadius = 50;
+  var initBrushRadius = 20;
   var initBrushMinAngle = Math.PI / 2.0;
-  var initBrushDepthTest = false;
+  var initBrushDepthTest = true;
   var initSpacing = 0.05;
   var initStampingMode = false;
   var initExportTransform = 'none';
