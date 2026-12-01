@@ -13,6 +13,7 @@ drawing scrollbar on left
 improve ui
 advanced options on left texture material is missing
 undo undos the whole stroke, leave current implementation as option
+rotacia textury
 
 # ideas
 viac kresliacich funkcii ?
