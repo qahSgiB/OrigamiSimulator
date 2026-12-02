@@ -27,6 +27,9 @@ function initImporter(globals){
                 globals.filename = name;
                 globals.extension = extension;
                 $.getJSON("assets/" + url, undefined, function (fold) {
+                    // TODO(tomas): fold import nefungoval, kreslilo sa akoby na opacnu stranu
+                    fold = globals.pattern.reverseFaceOrder(fold);
+
                     globals.pattern.setFoldData(fold, true);
                 });
         } else {
