@@ -909,7 +909,7 @@ function initControls(globals) {
         setBrushTextureLink(textureId, textureUrl);
     });
 
-    setBrushTextureLink(0, 'assets/hors.png');
+    setBrushTextureLink(0, 'assets/brushes/star.png');
 
     // TODO: default values
     setSlider("#brush-size", 20, 1, 100, 1, function (brushSize) {
@@ -984,6 +984,7 @@ function initControls(globals) {
     });
 
     setLink("#drawing-reset-controls", function () {
+        var oldTextureId = globals.drawing.brush.getTextureId();
         var oldBrushClass = brushTypeClass(globals.drawing.brush.getType());
 
         // TODO: ui reseting maybe shouldn't be done here
@@ -993,7 +994,7 @@ function initControls(globals) {
         brushColor.val('000000');
         brushColor.css({ 'border-color': '#000000' });
 
-        $('#brush-texture-image').attr('src', 'assets/hors.png');
+        $('#brush-texture-image').attr('src', 'assets/brushes/star.png');
 
         $("#brush-size").slider('value', 20);
         $('#brush-size-value').text('20 px');
@@ -1024,6 +1025,11 @@ function initControls(globals) {
         $(brushClass).addClass("brush-type-image-active");
 
         showBrushControls(brushType); // TODO: global constant
+
+        var oldTextureElementId = '#' + brushTextureElementId(oldTextureId);
+        $(oldTextureElementId).removeClass('brush-texture-grid-item-active');
+
+        $('#' + brushTextureElementId(0)).addClass('brush-texture-grid-item-active');
     });
 
     setCheckbox("#export-rotate", false, function (exportRotate) {

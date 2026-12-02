@@ -104,6 +104,8 @@ function initDrawing(globals) {
     globalsDrawing.textureFront = qRenderTargetFront.texture;
     globalsDrawing.textureBack = qRenderTargetBack.texture;
 
+    globalsDrawing.brush.setTextureNew(initBrushTexture);
+
     resetControlsValues();
 
     globalsDrawing.undo.makeStepClear(true, true, globalsDrawing.interactivity.getClearColor());
@@ -202,7 +204,7 @@ function initDrawing(globals) {
   function resetControlsValues() {
     globalsDrawing.brush.setType(initBrushType);
     globalsDrawing.brush.setColorHex(initBrushColor);
-    globalsDrawing.brush.setTextureNew(initBrushTexture);
+    globalsDrawing.brush.setTextureById(0);
     globalsDrawing.brush.setMaskingRadius(initBrushRadius);
     globalsDrawing.brush.setMaskingMinAngle(initBrushMinAngle);
     globalsDrawing.brush.setMaskingDepthTest(initBrushDepthTest);
@@ -238,7 +240,7 @@ function initDrawing(globals) {
 
   var initBrushType = 3;
   var initBrushColor = '000000';
-  var initBrushTexture = 'assets/hors.png';
+  var initBrushTexture = 'assets/brushes/star.png';
   var initBrushRadius = 20;
   var initBrushMinAngle = Math.PI / 2.0;
   var initBrushDepthTest = true;
