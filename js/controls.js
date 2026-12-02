@@ -943,7 +943,7 @@ function initControls(globals) {
         globals.model.setMeshMaterial();
     });
 
-    setCheckbox("#drawing-back-side", false, function (backSide) {
+    setCheckbox("#drawing-back-side", true, function (backSide) {
         globals.drawing.interactivity.setBackSideEnabled(backSide);
         globals.model.setMeshMaterial();
     });

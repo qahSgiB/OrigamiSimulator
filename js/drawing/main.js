@@ -247,7 +247,7 @@ function initDrawing(globals) {
   var initExportTransform = 'none';
   var initClearColor = new THREE.Color(1.0, 0.65, 0.9); // 'ffa6e6'
   var initFrontSideEnabled = true;
-  var initBackSideEnabled = false;
+  var initBackSideEnabled = true;
 
   // # instance index attribute
   var indexes = new Float32Array(512);
